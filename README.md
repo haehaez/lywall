@@ -17,14 +17,14 @@ Arraste arquivos, e o LY(wall) monta tudo na tela sozinho.
 
 ## O que ele faz
 
-- 🎬 **Parede automática**: solte vídeos, fotos e GIFs e eles se encaixam lado a lado, sem buracos. Também tem os modos grade e livre.
-- 🔍 **Zoom e enquadramento** em cada tile: rodinha do mouse para aproximar, arrastar para enquadrar.
-- 🎵 **Metrônomo / modo música**, com BPM sempre à vista.
-- ✍️ **Texto sobre a parede**, com fontes e efeitos (neon, gradiente, gummy…) e a linha "minhoca" que liga o texto ao vídeo.
-- 💾 **Presets e sessão**: salve suas paredes e volte de onde parou.
-- ⏱️ **Timer de sessão**.
-- ⚡ **Leve**: gera cópias menores dos vídeos e fotos pesadas, para tudo rodar liso.
-- 🔄 **Atualiza sozinho**.
+- 🎬 **Parede automática** de vídeos, fotos e GIFs
+- 🔍 **Zoom e enquadramento** em cada tile
+- 🎵 **Metrônomo**
+- ✍️ **Texto sobre a parede**
+- 💾 **Presets e sessão**
+- ⏱️ **Timer**
+- ⚡ **Leve**
+- 🔄 **Atualiza sozinho**
 
 ## Como instalar
 
@@ -33,7 +33,3 @@ Arraste arquivos, e o LY(wall) monta tudo na tela sozinho.
 3. Abra o arquivo e siga o instalador.
 
 > Já usa a versão antiga (1.x)? É só instalar a 2: seus presets, sua sessão e seu perfil são importados na primeira abertura.
-
----
-
-<div align="center"><sub>@Mitsu ほし</sub></div>
