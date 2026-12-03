@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "notes": "LY(wall) 2: nova versão em Rust + Tauri. Mais leve, barra de título própria, layouts Preencher/Grade/Livre, gaveta lateral, metrônomo, texto com efeitos e minhoca.",
+  "pub_date": "2026-12-03T21:47:37.960Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcXpMS0RQSVFHbzBGbjJlZmtOdlFvVDhiL29uM2pHTkdqRk1wR3hLYyswY2pSaW5MZnp6WmRhOW10UjlrYmxBMURCN0llNndHWklKUUhkMGZlRkpQVEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM0NDQ3CWZpbGU6TFkod2FsbClfMi4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4wCmFZSjJ4TGJScjgrNFM3OWdiVjNoOGgzdnpldmdQZzArQmlid0ZhQUtPQmljVGxhR1h0dTVkdTNRZDcxbkprandhazFmdmJvbk5ybWJTWjNDdWFybkJRPT0K",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.0/LYwall_2.0.0_x64-setup.exe"
+    }
+  }
+}
