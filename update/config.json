@@ -19,6 +19,7 @@
     }
   },
   "texts": {},
+  "numbers": {},
   "notices": [
     {
       "id": "aviso-mw9uj9lp",
@@ -38,6 +39,14 @@
     "page": [],
     "core": []
   },
-  "updatedAt": "2026-11-09T22:53:14.087Z",
-  "sig": "zcfMrp6JV5ZX7xr2/CyEEs8kWRlNVXfTEWaF6++e8Lc6oMtoHQ6/hu4y9rTHO8VaDLUnVHgNkdNXAX9X86+lCQ=="
+  "banner": null,
+  "badges": {},
+  "migrar": {
+    "title": "LY(wall) 2 chegou",
+    "text": "Mais leve e mais rápido. Seus presets e sua sessão vêm junto.",
+    "label": "Baixar a v2",
+    "url": "https://github.com/haehaez/lywall/releases/latest"
+  },
+  "updatedAt": "2026-12-03T22:49:47.331Z",
+  "sig": "IIzJWZ2DfkCSLaevRPeinxNSdtBVQ2ghYlFrob5GE6ONoA4xsce6JRiDVhY1YYVt1Fvvsb5aJRYVgPBTWhL2DQ=="
 }

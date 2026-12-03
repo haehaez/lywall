@@ -298,6 +298,10 @@ body.eco .wp{display:none}
 .cfgN b{display:block;margin-bottom:4px;color:#cbbdef}
 .cfgN span{color:#c9ccd1;white-space:pre-line}
 .cfgN button{position:absolute;top:8px;right:8px;width:24px;height:24px;border:0;border-radius:6px;background:none;color:#fff;cursor:pointer}
+.cfgG{border-color:transparent;background:linear-gradient(rgba(14,16,20,.97),rgba(14,16,20,.97)) padding-box,var(--holo-d) border-box;border:1px solid transparent}
+.cfgG b{background:var(--holo-h);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:15px}
+.cfgN .cfgGo{position:static;display:inline-block;width:auto;height:auto;margin-top:10px;padding:8px 18px;border-radius:8px;background:var(--holo-d);color:#1c1530;font-weight:700;font-size:13px}
+.cfgN .cfgGo:hover{filter:brightness(1.07)}
 .cfgM{pointer-events:auto;text-align:center;background:rgba(14,16,20,.95);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 14px;color:#e8eaed;font-size:13px}
 .cfgM b{display:block;margin-bottom:4px}
 .cfgM small{display:block;margin-top:6px;color:#9aa0a6;font-size:11px}
@@ -2462,7 +2466,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)saveSession
   }
   function notices(c){
     const now=Date.now(),b=layer();
-    b.querySelectorAll('.cfgN:not([data-tempo])').forEach(n=>n.remove());
+    b.querySelectorAll('.cfgN:not([data-tempo]):not(.cfgG)').forEach(n=>n.remove());
     for(const n of ((c&&c.notices)||[])){
       if(!n||!n.id||dismissed.has(n.id))continue;
       if(n.kind==='expira'&&(!n.expires||Date.parse(n.expires)<=now))continue;
@@ -2479,6 +2483,21 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)saveSession
     }
     for(const n of ((c&&c.notices)||[])){if(!n||!n.id)continue;const el=b.querySelector('.cfgN[data-id="'+n.id+'"]');if(el)b.appendChild(el)}
   }
+  // aviso de nova versão (config "migrar"): cartão com botão que abre o link no navegador; ✕ esconde até a próxima abertura
+  let migrarOff=false;
+  function migrar(c){
+    const b=layer(),old=b.querySelector('.cfgG'),m=c&&c.migrar;
+    const okUrl=m&&typeof m.url==='string'&&/^https:\/\/github\.com\/haehaez\/lywall(\/[A-Za-z0-9._~%\/-]*)?$/.test(m.url);
+    if(!okUrl||migrarOff||!(m.title||m.text)){if(old)old.remove();return}
+    const sig=JSON.stringify([m.title,m.text,m.label,m.url]);if(old&&old.dataset.sig===sig)return;if(old)old.remove();
+    const card=document.createElement('div');card.className='cfgN cfgG';card.dataset.sig=sig;
+    card.innerHTML='<b></b><span></span><div><button type="button" class="cfgGo"></button></div><button type="button" class="cfgX" aria-label="Fechar">✕</button>';
+    card.querySelector('b').textContent=m.title||'';card.querySelector('span').textContent=m.text||'';
+    card.querySelector('.cfgGo').textContent=m.label||'Baixar';
+    card.querySelector('.cfgGo').onclick=()=>{window.open(m.url,'_blank')};
+    card.querySelector('.cfgX').onclick=()=>{migrarOff=true;card.remove()};
+    b.insertBefore(card,b.firstChild);
+  }
   function maint(c){
     const b=layer();document.querySelectorAll('.cfgM').forEach(n=>n.remove());
     const m=c&&c.maintenance;if(!m||!m.start||!m.end)return;
@@ -2494,7 +2513,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)saveSession
     if(ativo)document.body.appendChild(card);else b.appendChild(card);
   }
   function limits(){const a=document.getElementById('pf_remind'),b=document.getElementById('pf_planned');if(a)a.max=NUM('remindMax',240);if(b)b.max=NUM('plannedMax',600)}
-  function applyAll(c){cfg=c;window.__cfg=c;try{localStorage.setItem('ly_cfg_cache',JSON.stringify(c))}catch(e){}features(c);texts(c);badges(c);limits();notices(c);maint(c);banner(c)}
+  function applyAll(c){cfg=c;window.__cfg=c;try{localStorage.setItem('ly_cfg_cache',JSON.stringify(c))}catch(e){}features(c);texts(c);badges(c);limits();notices(c);migrar(c);maint(c);banner(c)}
   window.LYCFG={apply:applyAll,get:()=>cfg,texts:TX,place:place,kinds:BK};
   async function boot(){
     if(!d||!d.getConfig)return;

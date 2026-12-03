@@ -1,8 +1,8 @@
 {
-  "version": "1.0.33",
+  "version": "1.0.34",
   "file": "index.html",
-  "releasedAt": "2026-11-18T17:34:10.762Z",
-  "notes": "+ Texto com linha minhoca até o vídeo/imagem\n+ Rastro de partículas atrás da caixa de texto",
-  "sha256": "03a586922cab7c9eec7d8c0b481edab3e952b312413e66197fd5a92c24def5ed",
-  "sig": "ZUzbPnLHtgJjsFDW3bbM3Pk2u1xbrtTOefQjlNinL2IXui+IYI00sCIrc7Uk0u03sk71e8ITG0WE/KXNVuYjDQ=="
+  "releasedAt": "2026-12-03T22:33:19.002Z",
+  "notes": "+ Aviso para baixar o LY(wall) 2",
+  "sha256": "453d409c7ff2bdf6301b18c81d2e59eb1ff423de0a65690ba36d9d9bd892343c",
+  "sig": "Wf26wyrlNQ5Kr3eKZ/nO1cafU6pknjsHKPYOD87aAwHnWtJgV+KBw7kwQ08d2t+QnRGK0ZfpuhumZ5uOkxoOCw=="
 }
