@@ -1,11 +1,11 @@
 {
-  "version": "2.0.2",
-  "notes": "Painel de Configurações reorganizado: timer mais compacto, atalhos como teclas, status colorido.",
-  "pub_date": "2026-12-04T05:41:07.107Z",
+  "version": "2.0.3",
+  "notes": "Sala de parede com amigos do LY(cord), perfil em Configuracoes, layout livre como padrao com memoria, videos HEVC tocam na hora, animacoes suaves e correcoes",
+  "pub_date": "2026-12-04T14:18:00.694Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTJ3QU9RV3hzQmowcGdWS05jcEV3cDg0R2ZCVTluYjhaaklxWkhBVFUvaE9SQy9ZUmx5aXBRQWF3Wi9xa1VEVUdGdzNCeEdJRzVwN0Z2Vk9YL2R2K2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzYyODQ3CWZpbGU6TFkod2FsbClfMi4wLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4yClRlTlM1SE1ZMngrWUc2VGpFZ1h6NnVGbmVhQUowN0lhdEIwUmhjSVprSkNtTWx2Yyt0YmNvM3BNZzNVdWhsZ0o5SHVPaU9oV2x6cEVDUzhIbDBVSUNnPT0K",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.2/LYwall_2.0.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcXhOMEVHTWFMZkh0NXIralZpWUUrcDMxNVBJVWh3Zmd5V2F6bGErRGxFbkgxMWRNUHRFWUwrbUZlVUhkM1hpbFBPQVl2c2k0NWY3emk1L1I3QXhiYVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkzODc0CWZpbGU6TFkod2FsbClfMi4wLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4zCnNvY083QU1BMTlNSlliLzFRdnZmZjlOTE9JSUJWWkM2RTc3emk5U1lzN21KckdFM3R3SGlleldWVXlBeDVGYWFJSWRSd2Q1RXRvSVRPSkxwQUtFWkRBPT0K",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.3/LYwall_2.0.3_x64-setup.exe"
     }
   }
 }
