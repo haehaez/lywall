@@ -1,11 +1,11 @@
 {
-  "version": "2.0.11",
-  "notes": "+ Botão Enviar relatório em Configurações › Sobre: você vê o texto, sem caminhos nem e-mails, e envia só se quiser",
-  "pub_date": "2026-12-06T18:10:18.109Z",
+  "version": "2.0.12",
+  "notes": "- Imagem não fica mais borrada na parede infinita até passar o mouse",
+  "pub_date": "2026-12-06T19:58:13.041Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcXh6UXY2SHJ1cG5FSElieUtrUGJreC80QWpiZllxeGtHbmdPM1FvU1VOYUxhdWJkbWdkR3RDVlVQTFUrQlZ1RFJsR1d0Zk1CbXVSUEt2K3cxR1RCYmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgwNjAxCWZpbGU6TFkod2FsbClfMi4wLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTEKRjZ2QjhEY2RnMnlOeVNrRkpnVThaODByaTFTZGRjRjNBSlZLWWNtZWZoUk1JczhMakNmb1NGeHI5Q2lLalZxTzhKU0NqWjF0QTB6N0w4NkloK0N3REE9PQo=",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.11/LYwall_2.0.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcStlSk1qM0d2R0h4REZucERCYU10S3ZrakEydmZpYkFiaUdkL3o2NHdyQmQzcDBHODA4OThscXlsMjlDV3p3RG5KMWJGRjdYTExDckovYTg5dkpoOHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg3MDcxCWZpbGU6TFkod2FsbClfMi4wLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTIKcFJSbkQxVWhtSDNnN0hoSEZ0Y3VTMUNyY2llM0h2ZWh5aytlL0E4WmtWdTBnaFhRbUZOOFlmQ3Vja0k4S0pLeXVIZUJxNUJ2Y0szaGlsTyt0MkRaQWc9PQo=",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.12/LYwall_2.0.12_x64-setup.exe"
     }
   }
 }
