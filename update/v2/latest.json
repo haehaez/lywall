@@ -1,11 +1,11 @@
 {
-  "version": "2.0.5",
-  "notes": "+ Sala: arquivos enviados direto do disco, aos pedaços, com progresso 'Recebendo de X'; + Balão de atualização com novidades e correções separadas; - Arquivos da sala não ficam mais presos em 'aguardando'",
-  "pub_date": "2026-12-06T03:27:12.333Z",
+  "version": "2.0.6",
+  "notes": "+ Instalador com tema escuro e a identidade do LY(wall); + Sala: repasse pelo TURN quando a ligação direta não abre; + Sala: registro da conexão no log (direta ou repassada); - Arquivos da sala não chegavam entre redes diferentes",
+  "pub_date": "2026-12-06T06:03:10.619Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTBuR2lkeUNxU2twdG14ZHQvUUpUeENJaE0rVHF2SEJ2anlkTG5KOHBZUVFQM1BCN3RaSlJDQ0VZN3dpM3Vmd1Z0cWNkaHN3Z1hCdlVzTGxEOHJxWGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3NjIzCWZpbGU6TFkod2FsbClfMi4wLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC41CjBUZmdwTVJLZ29QZmZzZEJzbGlNVzdrZVNiZEJ5ZzdFZmgxQU5DZi9seXFOYk5uaGtjUUx5eWFzVkRGZHYxZzAvNHlSeFJyVXZ0WklHVkYvN3RldUNnPT0K",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.5/LYwall_2.0.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTlKV25zbnI4UmFNVVhad2NOeW9FUXFXNVFYeFRoeWJtdDJVTTlsS2RaWFFmeXQ2ZkF6WFN3eWFkc3FmeWh5a01wWXkzQWE0ZVZyYVU4V1k1WUMzWHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM2OTgwCWZpbGU6TFkod2FsbClfMi4wLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC42CjZpUkF3YTdON2lPVCs2UE81TW12RDdZRjRzSkxvaXFwZWNTcW5qLyt1QVR1TTIyb3lYUG1EMzhZa0hjd1hrSEtidGhCOU9LUW5wRnpzYTJla0RybEFBPT0K",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.6/LYwall_2.0.6_x64-setup.exe"
     }
   }
 }
