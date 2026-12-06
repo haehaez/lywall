@@ -1,11 +1,11 @@
 {
-  "version": "2.0.3",
-  "notes": "Sala de parede com amigos do LY(cord), perfil em Configuracoes, layout livre como padrao com memoria, videos HEVC tocam na hora, animacoes suaves e correcoes",
-  "pub_date": "2026-12-04T14:18:00.694Z",
+  "version": "2.0.4",
+  "notes": "+ Texto: barra nova com ícones, estilos prontos, fundo da caixa e seletor de cor próprio; + Sala: salvar preset em conjunto; - Texto não encolhe mais ao mudar a cor; - Barra do texto não fica atrás da barra de título; - Clicar fora tira a seleção do texto",
+  "pub_date": "2026-12-06T01:04:10.028Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcXhOMEVHTWFMZkh0NXIralZpWUUrcDMxNVBJVWh3Zmd5V2F6bGErRGxFbkgxMWRNUHRFWUwrbUZlVUhkM1hpbFBPQVl2c2k0NWY3emk1L1I3QXhiYVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkzODc0CWZpbGU6TFkod2FsbClfMi4wLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4zCnNvY083QU1BMTlNSlliLzFRdnZmZjlOTE9JSUJWWkM2RTc3emk5U1lzN21KckdFM3R3SGlleldWVXlBeDVGYWFJSWRSd2Q1RXRvSVRPSkxwQUtFWkRBPT0K",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.3/LYwall_2.0.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcStoUW5ick5GZThDeTJ6OWVjTUsycVg2dlJNSXBOUUxjT0JFa3BodWkyQVhnWDYyNHdJZTErY3ExNFR3N2NXUUVsd1NjZ1VvQzNXNlpWRkRyejVvRmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE4ODA0CWZpbGU6TFkod2FsbClfMi4wLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC40CkJiOHcwVU1qeG5nQ0pzelkvQXVHYnoxSldQczJWa1Q1Y2pHdU5IM3B4RTZyNjdoNGtwdkswa3Y2RHZMbWhQeEpVOS80VGRJVHdWc0tmRzdsbXRSYkN3PT0K",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.4/LYwall_2.0.4_x64-setup.exe"
     }
   }
 }
