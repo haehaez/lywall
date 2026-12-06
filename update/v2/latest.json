@@ -1,11 +1,11 @@
 {
-  "version": "2.0.4",
-  "notes": "+ Texto: barra nova com ícones, estilos prontos, fundo da caixa e seletor de cor próprio; + Sala: salvar preset em conjunto; - Texto não encolhe mais ao mudar a cor; - Barra do texto não fica atrás da barra de título; - Clicar fora tira a seleção do texto",
-  "pub_date": "2026-12-06T01:04:10.028Z",
+  "version": "2.0.5",
+  "notes": "+ Sala: arquivos enviados direto do disco, aos pedaços, com progresso 'Recebendo de X'; + Balão de atualização com novidades e correções separadas; - Arquivos da sala não ficam mais presos em 'aguardando'",
+  "pub_date": "2026-12-06T03:27:12.333Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcStoUW5ick5GZThDeTJ6OWVjTUsycVg2dlJNSXBOUUxjT0JFa3BodWkyQVhnWDYyNHdJZTErY3ExNFR3N2NXUUVsd1NjZ1VvQzNXNlpWRkRyejVvRmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE4ODA0CWZpbGU6TFkod2FsbClfMi4wLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC40CkJiOHcwVU1qeG5nQ0pzelkvQXVHYnoxSldQczJWa1Q1Y2pHdU5IM3B4RTZyNjdoNGtwdkswa3Y2RHZMbWhQeEpVOS80VGRJVHdWc0tmRzdsbXRSYkN3PT0K",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.4/LYwall_2.0.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTBuR2lkeUNxU2twdG14ZHQvUUpUeENJaE0rVHF2SEJ2anlkTG5KOHBZUVFQM1BCN3RaSlJDQ0VZN3dpM3Vmd1Z0cWNkaHN3Z1hCdlVzTGxEOHJxWGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3NjIzCWZpbGU6TFkod2FsbClfMi4wLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC41CjBUZmdwTVJLZ29QZmZzZEJzbGlNVzdrZVNiZEJ5ZzdFZmgxQU5DZi9seXFOYk5uaGtjUUx5eWFzVkRGZHYxZzAvNHlSeFJyVXZ0WklHVkYvN3RldUNnPT0K",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.5/LYwall_2.0.5_x64-setup.exe"
     }
   }
 }
