@@ -1,11 +1,11 @@
 {
-  "version": "2.0.10",
-  "notes": "+ Perfil novo igual ao do LY(cord): status, insígnias com imagem, balão de status e indicador de sala; + Aba Atalhos nas Configurações; + Minimapa mais compacto, botão de voltar ao início e botão do mapa na barra de cima; + Presets salvos em conjunto guardam cópias dos arquivos de cada pessoa e usam a cópia se o original sumir; - Arquivos que o convidado já tinha abertos agora vão para a sala",
-  "pub_date": "2026-12-06T17:32:48.386Z",
+  "version": "2.0.11",
+  "notes": "+ Botão Enviar relatório em Configurações › Sobre: você vê o texto, sem caminhos nem e-mails, e envia só se quiser",
+  "pub_date": "2026-12-06T18:10:18.109Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcStoRUgyMmQzVXRwODdDKzhEdFh2YUxDTk41eDAxUFFoV3NrMkI4VEFWd21MbWpSWkRmenZRSzlHZGt3L29sclA1RmV0eFg1Y0xiMVB2ZkF2Vlk3aGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc4MzU5CWZpbGU6TFkod2FsbClfMi4wLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTAKMkRKR2Y2d1pQM1dwL0ZoMkVDZTE3WldwNTJVWXlLQVNONEwyYVlGVjFxOVFJUE1xc0FVekMrV1pzVUpyUWpCNC9DVWFzYmtsbGhqNHp2Uy95dDBzQUE9PQo=",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.10/LYwall_2.0.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcXh6UXY2SHJ1cG5FSElieUtrUGJreC80QWpiZllxeGtHbmdPM1FvU1VOYUxhdWJkbWdkR3RDVlVQTFUrQlZ1RFJsR1d0Zk1CbXVSUEt2K3cxR1RCYmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgwNjAxCWZpbGU6TFkod2FsbClfMi4wLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTEKRjZ2QjhEY2RnMnlOeVNrRkpnVThaODByaTFTZGRjRjNBSlZLWWNtZWZoUk1JczhMakNmb1NGeHI5Q2lLalZxTzhKU0NqWjF0QTB6N0w4NkloK0N3REE9PQo=",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.11/LYwall_2.0.11_x64-setup.exe"
     }
   }
 }
