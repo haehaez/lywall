@@ -1,11 +1,11 @@
 {
-  "version": "2.0.8",
-  "notes": "- Sala: os arquivos não eram enviados (o app achava que o próprio arquivo já tinha vindo de outra pessoa)",
-  "pub_date": "2026-12-06T07:03:14.556Z",
+  "version": "2.0.9",
+  "notes": "+ Parede infinita no modo Livre (arrastar o fundo, Ctrl+rodinha = zoom, minimapa que pode ser escondido); + Arrasto na sala mais responsivo; + Mais formatos: .jfif, .avif, .apng, .ico, .mts, .m2ts, .ogv e outros; - Tile mexido pelo outro na sala não volta mais como recebido",
+  "pub_date": "2026-12-06T15:09:27.075Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTloT2pWWDBoandjS1JyR3BaTEtZbXZjZjQ5bDNTVkdtTmRCYTU0ZnU5Q0l4V09BMmY3WGhWa1JYdmNLUTd6cFhFQmg0bkRKUjd4NW94YzNQd1RwTmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQwNTc3CWZpbGU6TFkod2FsbClfMi4wLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC44CjBpZzYzY0I2S3ZmcGYvWXYyTXQ2TXZuTTdHRlk4eEgrbTJvQzJrai9kZDV3eHNhc0xBZnNWYkxuQkh1cUk4L1VKYy9aRUgwRi9oclFtWmc1bEFYMEF3PT0K",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.8/LYwall_2.0.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTdPOVhzRUpqZ1BYSEpwc05nU2E2TTY0aFVYMm4rMXRsSWFrNkxYYm1VYmNXTE93L2tvS3h6SDlpK0YyYUFqK3NJWkRLSWdLemg2SndGa2x4NkZpdFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY5NzU3CWZpbGU6TFkod2FsbClfMi4wLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC45CnRaU2FyM0QrQnF2T1F3WXlSQ0ltcHBTOGRjcjRQUDBHYktuNFZyLzNQeVRTUlB3Wm9Fd24yMnVWR3JSemJMOTBGL3FHWUswSlZQT21ja0lvcS9KRUJRPT0K",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.9/LYwall_2.0.9_x64-setup.exe"
     }
   }
 }
