@@ -1,11 +1,11 @@
 {
-  "version": "2.0.6",
-  "notes": "+ Instalador com tema escuro e a identidade do LY(wall); + Sala: repasse pelo TURN quando a ligação direta não abre; + Sala: registro da conexão no log (direta ou repassada); - Arquivos da sala não chegavam entre redes diferentes",
-  "pub_date": "2026-12-06T06:03:10.619Z",
+  "version": "2.0.7",
+  "notes": "+ Sala: registro detalhado de cada passo do envio de arquivos no log",
+  "pub_date": "2026-12-06T06:38:45.623Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTlKV25zbnI4UmFNVVhad2NOeW9FUXFXNVFYeFRoeWJtdDJVTTlsS2RaWFFmeXQ2ZkF6WFN3eWFkc3FmeWh5a01wWXkzQWE0ZVZyYVU4V1k1WUMzWHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM2OTgwCWZpbGU6TFkod2FsbClfMi4wLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC42CjZpUkF3YTdON2lPVCs2UE81TW12RDdZRjRzSkxvaXFwZWNTcW5qLyt1QVR1TTIyb3lYUG1EMzhZa0hjd1hrSEtidGhCOU9LUW5wRnpzYTJla0RybEFBPT0K",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.6/LYwall_2.0.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTduU0llc0hSNzNxdDVDb0lBME5hL1FnZ2RvK3ZPMDBBWWM1cno3VEpXRnd5T1ZBVWZkUEUvb0Robk0vSEU2R3M3TG8wZ3gvZDRQOXlXS0tWNkdBVUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM5MTEyCWZpbGU6TFkod2FsbClfMi4wLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC43CmUxTnI3RytQcG1aTURxTmsxK3N3ZjRTT3Zob1lLTDBFWm55UEM3TmZxM213TGtHc01yZVNOTkRiMzUraW1YcWdHbldPWUlTd1lldmcyb0g3eEpobENBPT0K",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.7/LYwall_2.0.7_x64-setup.exe"
     }
   }
 }
