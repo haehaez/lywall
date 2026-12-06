@@ -1,11 +1,11 @@
 {
-  "version": "2.0.7",
-  "notes": "+ Sala: registro detalhado de cada passo do envio de arquivos no log",
-  "pub_date": "2026-12-06T06:38:45.623Z",
+  "version": "2.0.8",
+  "notes": "- Sala: os arquivos não eram enviados (o app achava que o próprio arquivo já tinha vindo de outra pessoa)",
+  "pub_date": "2026-12-06T07:03:14.556Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTduU0llc0hSNzNxdDVDb0lBME5hL1FnZ2RvK3ZPMDBBWWM1cno3VEpXRnd5T1ZBVWZkUEUvb0Robk0vSEU2R3M3TG8wZ3gvZDRQOXlXS0tWNkdBVUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM5MTEyCWZpbGU6TFkod2FsbClfMi4wLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC43CmUxTnI3RytQcG1aTURxTmsxK3N3ZjRTT3Zob1lLTDBFWm55UEM3TmZxM213TGtHc01yZVNOTkRiMzUraW1YcWdHbldPWUlTd1lldmcyb0g3eEpobENBPT0K",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.7/LYwall_2.0.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTloT2pWWDBoandjS1JyR3BaTEtZbXZjZjQ5bDNTVkdtTmRCYTU0ZnU5Q0l4V09BMmY3WGhWa1JYdmNLUTd6cFhFQmg0bkRKUjd4NW94YzNQd1RwTmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQwNTc3CWZpbGU6TFkod2FsbClfMi4wLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC44CjBpZzYzY0I2S3ZmcGYvWXYyTXQ2TXZuTTdHRlk4eEgrbTJvQzJrai9kZDV3eHNhc0xBZnNWYkxuQkh1cUk4L1VKYy9aRUgwRi9oclFtWmc1bEFYMEF3PT0K",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.8/LYwall_2.0.8_x64-setup.exe"
     }
   }
 }
