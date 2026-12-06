@@ -1,0 +1,3 @@
+# A página da v1 (update/index.html) é gerada, com fontes embutidas em base64;
+# não deve contar nas linguagens do repositório.
+*.html linguist-generated=true
