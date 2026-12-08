@@ -1,0 +1,42 @@
+{
+  "name": "lywall-rs",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json",
+    "test": "vitest run && cd src-tauri && cargo test --quiet",
+    "test:ui": "vitest run",
+    "tauri": "tauri",
+    "preapp": "node scripts/livre-porta.mjs",
+    "app": "tauri dev",
+    "prerapido": "node scripts/livre-porta.mjs",
+    "rapido": "node scripts/rapido.mjs",
+    "app2": "node scripts/app2.mjs",
+    "dist": "node scripts/dist.mjs",
+    "publicar": "node scripts/publicar.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@tauri-apps/cli": "^2.13.0",
+    "@tsconfig/svelte": "^5.0.9",
+    "@types/node": "^26.6.6",
+    "jsdom": "^31.0.1",
+    "svelte": "^5.59.1",
+    "svelte-check": "^4.7.8",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/outfit": "^5.3.0",
+    "@supabase/realtime-js": "^2.120.0",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "@tauri-apps/plugin-process": "^2.4.0",
+    "@tauri-apps/plugin-updater": "^2.14.1"
+  }
+}
