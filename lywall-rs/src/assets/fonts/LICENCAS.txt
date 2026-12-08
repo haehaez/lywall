@@ -1,0 +1,2 @@
+Fontes embutidas no LY(wall) (subconjunto latino, formato woff2), obtidas dos pacotes @fontsource.
+Todas sob a SIL Open Font License 1.1 (https://openfontlicense.org): Nunito, Fredoka, Playfair Display, JetBrains Mono, Bebas Neue, Caveat, Press Start 2P, MedievalSharp, Pirata One, Bungee, Pacifico.
