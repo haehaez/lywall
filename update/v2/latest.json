@@ -1,11 +1,11 @@
 {
-  "version": "2.0.15",
-  "notes": "- menu do botão direito fecha ao clicar fora",
-  "pub_date": "2026-12-07T15:30:56.235Z",
+  "version": "2.0.16",
+  "notes": "+ atualizar o preset carregado e salvar variantes; + visual novo da aba Presets; + pergunta antes de excluir um preset; - menos uso do processador com o app parado",
+  "pub_date": "2026-12-08T14:29:19.131Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcXoxeW9UQ0xQNXBoNE1kOFFlUHBlOXN5bnAzRDBxNEdDOGwrUmpOQWQ5VmJvUThqU3RiMW1Xb2NOSW42Y2hOcFF3bUsyZWRkSUdSL1gwdklWMEk3bHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3NDUzCWZpbGU6TFkod2FsbClfMi4wLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTUKTXY4WlQrbnVhWkxlYTFjbElSYmpxcVoxckw5RzJHM0ZzajBFS3JIMVpQcjcxbVdlbFJyRXdieFloaGVtUmFDa3NXcG5JV2FPbVVzLzNQcEo1UkltQXc9PQo=",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.15/LYwall_2.0.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTQ1bnFyU2pyRU1tZFZCNldHZGM4NFB0RHFRVjIrVEpVK2M2R29LSjErOUlFWG9qMG1Gc29GaEJJQlE4T3gxNEFVMDFBZGhCT2tOcmRwL2RMcTFQZmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQwMTQ5CWZpbGU6TFkod2FsbClfMi4wLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTYKVmpTQ0hld2hhOHlNL21LRlkzOHBrdVlwMWdwRDAzeUM5bjU5RzlOY0RIYlR6a3pDdDB6YmpSTFg4MDBQdjN0ZHZiSWRCNGtRdmZZYVlLWFNtQmQvQlE9PQo=",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.16/LYwall_2.0.16_x64-setup.exe"
     }
   }
 }
