@@ -1,11 +1,11 @@
 {
-  "version": "2.0.18",
-  "notes": "+ Aba Sala refeita: quem está online aparece primeiro, Chamar já abre a sala e convida, e dá para ver quem está dentro e os arquivos chegando; + Amigo que estava fora recebe o convite de novo sozinho quando abre o LY(wall), e o aviso tem botão Entrar; + Selo nos presets salvos em conjunto, com quem estava na sala; + Animações nos ícones da barra; - Convites chegam mais rápido e a lista de amigos se atualiza sozinha; - Arquivos recebidos na sala ou colados ficam guardados e voltam ao reabrir o app ou carregar o preset; - O preset avisa quando faltam arquivos; - Salvar ou importar preset com nome repetido não apaga o antigo; - Cartão Na parede agora some quando o preset sai da parede; - Várias correções na sala ao sair, voltar e limpar a parede",
-  "pub_date": "2026-12-12T03:32:17.730Z",
+  "version": "2.0.19",
+  "notes": "+ Quando falta um arquivo, o quadro mostra uma miniatura apagada do que era, para você reconhecer; + O app procura sozinho o arquivo que sumiu, mesmo se ele mudou de pasta ou de nome; + O quadro diz em que pasta o arquivo estava; - Escolher uma imagem no lugar de um vídeo que faltava (ou o contrário) agora funciona",
+  "pub_date": "2026-12-12T04:37:57.501Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTBxc0M5WUtadzRUK1dzd1NDMlp1QnhGUys4NkRYUzNpM3NFU1JacU5rWi80OXJjNlo4U29DWXVmN2ZQenNOV1U1SDBTRVk2SFJEYklpM2RnRnBjS1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQ2MzIxCWZpbGU6TFkod2FsbClfMi4wLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTgKdG5vc1YrTnR4QjVTSy9iWlczY3RiaHdNQzBmV1B0UnBtelVFMlVNRHZSQUxrYXdscVlsWFM5QTlCTVFZVkoraUl4cHB1UDM1RHNTeThPRlpKdGpXRHc9PQo=",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.18/LYwall_2.0.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTlKODZ3THlqZHk1RjRVSEp4MTlYUTVlb1hNanhTaEVNdVNpNFBpOG9FRzVCODlxQUoyN1c5VU1WV1VucTREZXIyTWFoVTdnaGk0VzFNRXpGeG82S1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDUwMjYxCWZpbGU6TFkod2FsbClfMi4wLjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTkKbW1VWnJYZlZWUjU3WDhqbzZod0xRaVFDZE5YK2JWeDJNSlZPSVVDLzZ3RklpUGZmUTVOdlNHa3RYSzhkU3pvV1FZUWg2MVFjek4vcFp4Z3BUR2FYQkE9PQo=",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.19/LYwall_2.0.19_x64-setup.exe"
     }
   }
 }
