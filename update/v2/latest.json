@@ -1,11 +1,11 @@
 {
-  "version": "2.0.17",
-  "notes": "+ Configurações › Conforto: tamanho da interface (100/112/125%), escurecer a parede, menos animações e pausar vídeos que não aparecem; + Remover um item ou limpar a parede mostra aviso com Desfazer; + Atalhos novos: Espaço pausa todos, M liga/desliga o som de todos, F mostra tudo e 0 volta ao zoom 100% (no Livre), e os atalhos aparecem no menu do botão direito; + Textos pequenos maiores e mais legíveis; - Arquivo apagado ou movido vira \"arquivo aguardando\" em vez de quadro preto; - Fechar o app nunca fica preso salvando; - Aviso quando não dá para guardar a parede; - Cartão do preset não aparece mais com a parede limpa; - Menos uso de CPU com metrônomo parado, na sala e com vídeos fora da tela ou janela minimizada",
-  "pub_date": "2026-12-11T04:47:50.298Z",
+  "version": "2.0.18",
+  "notes": "+ Aba Sala refeita: quem está online aparece primeiro, Chamar já abre a sala e convida, e dá para ver quem está dentro e os arquivos chegando; + Amigo que estava fora recebe o convite de novo sozinho quando abre o LY(wall), e o aviso tem botão Entrar; + Selo nos presets salvos em conjunto, com quem estava na sala; + Animações nos ícones da barra; - Convites chegam mais rápido e a lista de amigos se atualiza sozinha; - Arquivos recebidos na sala ou colados ficam guardados e voltam ao reabrir o app ou carregar o preset; - O preset avisa quando faltam arquivos; - Salvar ou importar preset com nome repetido não apaga o antigo; - Cartão Na parede agora some quando o preset sai da parede; - Várias correções na sala ao sair, voltar e limpar a parede",
+  "pub_date": "2026-12-12T03:32:17.730Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTVKdFBWKzNtY1ZKVDJHTXowdG5CUEF4cUllUVN5ZW84WXNvWTRpRWs2TWw2Rjhpem5Tc2l3MWY5bEIxTkJTUlkxTENmQjFLUFo3encwNFEzN2FjclE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY0MzY1CWZpbGU6TFkod2FsbClfMi4wLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTcKcitzUkdCQjhYUEVMNXNrWHJTaTYxTTBWb0N6VjdybEJ2cmwzZFJXVi9KdHRNZGdhaTRaUlJlR01YNUJacFZ3Q0w4bDlhcDltMHUyNkt0bGN0ZWJZQXc9PQo=",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.17/LYwall_2.0.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTBxc0M5WUtadzRUK1dzd1NDMlp1QnhGUys4NkRYUzNpM3NFU1JacU5rWi80OXJjNlo4U29DWXVmN2ZQenNOV1U1SDBTRVk2SFJEYklpM2RnRnBjS1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQ2MzIxCWZpbGU6TFkod2FsbClfMi4wLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTgKdG5vc1YrTnR4QjVTSy9iWlczY3RiaHdNQzBmV1B0UnBtelVFMlVNRHZSQUxrYXdscVlsWFM5QTlCTVFZVkoraUl4cHB1UDM1RHNTeThPRlpKdGpXRHc9PQo=",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.18/LYwall_2.0.18_x64-setup.exe"
     }
   }
 }
