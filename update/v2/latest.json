@@ -1,11 +1,11 @@
 {
-  "version": "2.0.20",
-  "notes": "+ Cópias de segurança: o app guarda sozinho seus presets e a parede, e você traz de volta em Configurações, Geral; + Busca nos presets e Desfazer ao carregar um; + A qualidade escolhida de cada vídeo é lembrada; + A parede reabre no mesmo lugar e zoom; + No modo Livre, o arquivo solto aparece onde está o mouse; + Arquivo de pendrive ou HD externo volta sozinho ao reconectar; + O timer avisa quando o tempo planejado acaba; + A rodinha no minimapa dá zoom e o menu do botão direito aceita as setas do teclado; - Miniaturas não falham mais com o PC ocupado; - Desfazer agora inclui o zoom da rodinha e o texto digitado; - Na sala, ritmo mudado por outra pessoa vale na hora e envio que falha tenta de novo; - O relatório não leva mais nomes de arquivos",
-  "pub_date": "2026-12-13T08:56:34.727Z",
+  "version": "2.0.21",
+  "notes": "+ Minimizado, o app quase não gasta processador: animações, GIFs e linhas param enquanto você não vê; + Bem menos conversas com a internet em segundo plano; - Desconectar a conta agora fecha a sala e apaga amigos e convites da memória; - Sala mais protegida: ninguém age em nome de outra pessoa nem manda caminho de arquivo para o seu PC; - O relatório não leva mais nomes de amigos e de presets; - Fotos só são baixadas do próprio LY(cord)",
+  "pub_date": "2026-12-14T07:45:39.012Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcTRaWWNoZmVUNzBOelcvVkdVa2RFTjlkRmU3NnZsZ3NqUEJCTURpU3pCWnJpaHUvNU50MWgxZU4zaTc5b2M3NC9BdDFtTTEzelp0MmZtN0ppcDhtZUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUyMTgzCWZpbGU6TFkod2FsbClfMi4wLjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjAKV1ZqUk1GMVA1cUQ3aU1samw2U2RoWm95Znlwcnc4YUVROFpQWEVzTXQ3WEh4TEppN0oybmFkbEJFbkh2WXJnZ2ZManVMd0lXR2hYSXB5R2tJK1FIQ3c9PQo=",
-      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.20/LYwall_2.0.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUhSOGRES0NQcXd0eVpnMy9ZQmFwMHA3a2VYZCtFMmREdk1jQmgvMkJKME94cHA2TzhGaWJma3hQaS9JWXl4RFVENjgwUmRQTStwS0NKTFkzWUErdS9BTmVKUWZPTFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM0MzE4CWZpbGU6TFkod2FsbClfMi4wLjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjEKeW9VWkpyVVcza3VPWXl6LytrTldoYTRxeWYwR2QzeGFDdG1hVjd1Nkt1U1lxUXk5eW93R2lpem4rc0d1bUNyWWxCOTZWNjB5WVlPYTNKOE9OUDFkQnc9PQo=",
+      "url": "https://github.com/haehaez/lywall/releases/download/v2.0.21/LYwall_2.0.21_x64-setup.exe"
     }
   }
 }
